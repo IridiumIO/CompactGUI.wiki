@@ -29,6 +29,7 @@ The following tables show games and programs that have been compressed.
 | Portal Stories: Mel         	| XPress16K          	|   8.5 GB 	|   5.7 GB 	|  2.9 GB 	|   ![66](http://progressed.io/bar/66) 	|
 | Rocket League               	| XPress8K           	|   7.6 GB 	|   7.3 GB 	|  0.3 GB 	|   ![96](http://progressed.io/bar/96) 	|
 | Sniper: Ghost Warrior 2     	| XPress16K          	|   7.9 GB 	|   7.6 GB 	|  0.3 GB 	|   ![96](http://progressed.io/bar/96) 	|
+| Space Hulk: Deathwing     	| XPress16K          	|   32 GB 	|   4.1 GB 	|  28 GB 	|   ![12](http://progressed.io/bar/12) 	|
 | Sonic & All Stars Racing TF 	| XPress16K          	|   7.0 GB 	|   4.6 GB 	|  2.4 GB 	|   ![65](http://progressed.io/bar/65) 	|
 | Steam Folder                	| XPress16K          	| 323.0 GB 	| 280.0 GB 	| 43.0 GB 	|   ![87](http://progressed.io/bar/87) 	|
 | Team Fortress 2             	| XPress16K          	|  19.4 GB 	|  11.0 GB 	|  8.4 GB 	|   ![57](http://progressed.io/bar/57) 	|
