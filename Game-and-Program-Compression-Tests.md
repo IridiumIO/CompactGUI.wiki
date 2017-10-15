@@ -8,10 +8,12 @@ The following tables show games and programs that have been compressed.
 |-------------------------------|--------------------	|---------:	|---------:	|--------:	|-------------------------------------:	|
 | Age of Empires II HD        	| XPress16K          	|   4.5 GB 	|   3.5 GB 	|  1.0 GB 	|   ![78](http://progressed.io/bar/78) 	|
 | Beseige                     	| XPress16K          	|  1017 MB 	|   494 MB 	|  523 MB 	|   ![49](http://progressed.io/bar/49) 	|
+| Black Desert Online          	| XPress16K          	|  41.5 GB 	|   41.2 GB 	|  315 MB 	|   ![99](http://progressed.io/bar/99) 	|
 | Chivalry Medieval Warfare   	| XPress16K          	|  11.9 GB 	|   9.1 GB 	|  2.8 GB 	|   ![76](http://progressed.io/bar/76) 	|
 | Cities: Skylines            	| XPress16K          	|   6.5 GB 	|   3.9 GB 	|  2.5 GB 	|   ![61](http://progressed.io/bar/61) 	|
 | Civilization V              	| XPress16K          	|   8.3 GB 	|   6.4 GB 	|  1.9 GB 	|   ![77](http://progressed.io/bar/77) 	|
 | CoD: Modern Warfare         	| XPress16K          	|   7.1 GB 	|   6.9 GB 	|  0.2 GB 	|   ![98](http://progressed.io/bar/98) 	|
+| CoD: MW Remastered    	| XPress16K          	|   43 GB 	|   36 GB 	|  7 GB 	|   ![83](http://progressed.io/bar/83) 	|
 | CoD: Modern Warfare 2       	| XPress16K          	|    12 GB 	|    12 GB 	|    0 GB 	| ![100](http://progressed.io/bar/100) 	|
 | Counter Strike: GO          	| XPress16K          	|  16.0 GB 	|   9.2 GB 	|  6.8 GB 	|   ![58](http://progressed.io/bar/58) 	|
 | Crysis 2 GOTY               	| XPress16K          	|    12 GB 	|    11 GB 	|    1 GB 	|   ![92](http://progressed.io/bar/92) 	|
