@@ -32,6 +32,7 @@ The following tables show games and programs that have been compressed.
 | Team Fortress 2             	| XPress16K          	|  19.4 GB 	|  11.0 GB 	|  8.4 GB 	|   ![57](http://progressed.io/bar/57) 	|
 | The Witcher 3               	| XPress16K          	|    50 GB 	|    43 GB 	|    7 GB 	|   ![86](http://progressed.io/bar/86) 	|
 | Tomb Raider                 	| XPress16K          	|  10.3 GB 	|   9.5 GB 	|  0.8 GB 	|   ![92](http://progressed.io/bar/92) 	|
+| Trackmania Nations Forever   	| XPress16K          	|  742 MB 	|   522 MB 	|  219 MB	|   ![70](http://progressed.io/bar/70) 	|
 
 
 # Programs
