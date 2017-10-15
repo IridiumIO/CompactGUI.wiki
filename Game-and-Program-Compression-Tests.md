@@ -50,3 +50,12 @@ The following tables show games and programs that have been compressed.
 | Google Sketchup 2017          	| XPress16K          	|  599 MB 	|  287 MB 	|  312 MB 	| ![48](http://progressed.io/bar/48) 	|
 | iTunes                        	| XPress16K          	|  413 MB 	|  226 MB 	|  187 MB 	| ![55](http://progressed.io/bar/55) 	|
 | Microsoft Office 2016 ProPlus 	| XPress16K          	| 3.54 GB 	| 1.66 GB 	| 1.88 GB 	| ![47](http://progressed.io/bar/47) 	|
+
+
+# Contributing
+If you want to add a game to the Wiki, open a new issue and Title it *"Wiki Result: Game Name"*. 
+Then post your results in the following format to create a table: 
+```
+Game Name | Algorithm Used | Before size in GB | After size in GB | %compressed|
+---|---|---|---|---
+```
