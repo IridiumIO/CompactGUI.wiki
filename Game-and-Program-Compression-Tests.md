@@ -1,9 +1,5 @@
 The following tables show games and programs that have been compressed.
 
-  [Games](#Games)
-
-  [Programs](#Programs)
-
 **Note the progress bar colours are reversed. (Red = more compressed, Green = less compressed)**
 
 # Games
