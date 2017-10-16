@@ -1,0 +1,206 @@
+The following tables show games that have been compressed. 
+
+**Note the progress bar colours are reversed. (Red = more compressed, Green = less compressed)**
+
+If you want to add a game to the Wiki, please fill out the form here: [Add Game Compression Result](https://goo.gl/forms/m59nBhLnEthSeqrC3)
+
+
+
+
+---
+
+# A-D
+
+| Algorithm | Game | Before | After | Savings | %Compression| 
+|------------------------------------------------------------:|-------------------------------------|--------:|--------:|--------:|:------------------------------------:|
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | 7 Days to Die | 3.7 GB | 2 GB | 1.7 GB | ![54](http://progressed.io/bar/54) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Age of Empires II HD | 4.5 GB | 3.5 GB | 995 MB | ![78](http://progressed.io/bar/78) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Age of Empires III | 4.1 GB | 3.1 GB | 1 GB | ![76](http://progressed.io/bar/76) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Agents of Mayhem | 43 GB | 19 GB | 24 GB | ![44](http://progressed.io/bar/44) |
+| ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg) | Agents of Mayhem | 51 GB | 21 GB | 30 GB | ![41](http://progressed.io/bar/41) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Arachronox | 1 GB | 1 GB | 0 MB | ![100](http://progressed.io/bar/100) |
+| ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg) | Artificial Academy 2 | 47 GB | 27 GB | 20 GB | ![57](http://progressed.io/bar/57) |
+| ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg) | Ashes of the Singularity | 19 GB | 14 GB | 5 GB | ![74](http://progressed.io/bar/74) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Assassin's Creed IV: Black Flag | 22 GB | 19 GB | 3 GB | ![86](http://progressed.io/bar/86) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Assassin's Creed Rogue | 12 GB | 10 GB | 2 GB | ![83](http://progressed.io/bar/83) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Assassins's Creed Syndicate | 41 GB | 27 GB | 14 GB | ![66](http://progressed.io/bar/66) |
+| ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg) | Batman Arkham Origins | 27.2 GB | 25.5 GB | 1.7 GB | ![94](http://progressed.io/bar/94) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Battle Chasers: Nightwar | 4 GB | 3.7 GB | 280 MB | ![93](http://progressed.io/bar/93) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Battlefield 4 | 68 GB | 59 GB | 9 GB | ![87](http://progressed.io/bar/87) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Beseige | 1 GB | 490 MB | 510 MB | ![49](http://progressed.io/bar/49) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Beyond Divinity | 7.7 GB | 2.1 GB | 5.6 GB | ![28](http://progressed.io/bar/28) |
+| ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg) | Beyond Eyes | 1.2 GB | 700 MB | 500 MB | ![58](http://progressed.io/bar/58) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Beyond Good and Evil | 2.1 GB | 1.7 GB | 380 MB | ![82](http://progressed.io/bar/82) |
+| ![LZX](https://img.shields.io/badge/-LZX-blue.svg) | Bioshock 2 | 13.2 GB | 9.1 GB | 4.1 GB | ![69](http://progressed.io/bar/69) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Bioshock 2 | 13.2 GB | 9.8 GB | 3.4 GB | ![74](http://progressed.io/bar/74) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Black Desert Online | 52 GB | 52 GB | 0 MB | ![100](http://progressed.io/bar/100) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Blade & Soul | 32 GB | 23 GB | 9 GB | ![72](http://progressed.io/bar/72) |
+| ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg) | Borderlands: The Presequel | 7.5 GB | 7 GB | 500 MB | ![93](http://progressed.io/bar/93) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Brawlhalla | 370 MB | 250 MB | 120 MB | ![68](http://progressed.io/bar/68) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Chivalry Medieval Warfare | 11.9 GB | 9.1 GB | 2.8 GB | ![76](http://progressed.io/bar/76) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Cities: Skylines | 6.5 GB | 3.9 GB | 2.5 GB | ![61](http://progressed.io/bar/61) |
+| ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg) | Cities: Skylines | 6.9 GB | 4.4 GB | 2.5 GB | ![64](http://progressed.io/bar/64) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Civilization V | 8.3 GB | 6.4 GB | 1.9 GB | ![77](http://progressed.io/bar/77) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | CoD: Modern Warfare | 7.1 GB | 6.9 GB | 168 MB | ![98](http://progressed.io/bar/98) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | CoD: Modern Warfare 2 | 12 GB | 12 GB | 0 MB | ![100](http://progressed.io/bar/100) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Counter Strike: GO | 16 GB | 9.2 GB | 6.8 GB | ![58](http://progressed.io/bar/58) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Crysis 2 GOTY | 12 GB | 11 GB | 1 GB | ![92](http://progressed.io/bar/92) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Cuphead | 11 GB | 2.9 GB | 8.1 GB | ![26](http://progressed.io/bar/26) |
+| ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg) | Cuphead | 11 GB | 3 GB | 8 GB | ![27](http://progressed.io/bar/27) |
+| ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg) | Dark Souls 3 | 25 GB | 13 GB | 12 GB | ![52](http://progressed.io/bar/52) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Darkwood | 3.7 GB | 1.6 GB | 2.1 GB | ![42](http://progressed.io/bar/42) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Dead Cells | 320 MB | 300 MB | 20 MB | ![94](http://progressed.io/bar/94) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Diablo 3 | 17.6 GB | 17.4 GB | 200 MB | ![99](http://progressed.io/bar/99) |
+| ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg) | Dishonored | 5.8 GB | 5.5 GB | 300 MB | ![95](http://progressed.io/bar/95) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Dishonored 2 | 40 GB | 20 GB | 20 GB | ![50](http://progressed.io/bar/50) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Divinity Original Sin 2 | 27 GB | 23 GB | 4 GB | ![85](http://progressed.io/bar/85) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | DOOM 2013 | 62 GB | 38 GB | 24 GB | ![61](http://progressed.io/bar/61) |
+| ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg) | DOOM 2013 | 67 GB | 59 GB | 8 GB | ![88](http://progressed.io/bar/88) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Dragon Age Origins Ultimate Edition | 24 GB | 14 GB | 10 GB | ![58](http://progressed.io/bar/58) |
+| ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg) | Dungeon Defenders 2 | 11.4 GB | 6.7 GB | 4.7 GB | ![59](http://progressed.io/bar/59) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Dying Light | 16 GB | 12 GB | 4 GB | ![75](http://progressed.io/bar/75) |
+
+---
+
+# E-H
+
+| Algorithm | Game | Before | After | Savings | %Compression| 
+|------------------------------------------------------------:|-------------------------------------|--------:|--------:|--------:|:------------------------------------:|
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Elite Dangerous | 26 GB | 26 GB | 0 MB | ![100](http://progressed.io/bar/100) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Enter the Gungeon | 1 GB | 200 MB | 800 MB | ![20](http://progressed.io/bar/20) |
+| ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg) | Escape from Tarkov | 9.5 GB | 4.8 GB | 4.7 GB | ![51](http://progressed.io/bar/51) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Everquest | 25 GB | 21 GB | 4 GB | ![84](http://progressed.io/bar/84) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Fallout 4 | 26 GB | 25 GB | 1 GB | ![96](http://progressed.io/bar/96) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Far Cry 2 | 3.3 GB | 2.8 GB | 468 MB | ![86](http://progressed.io/bar/86) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Far Cry 3 | 9.5 GB | 8.7 GB | 777 MB | ![92](http://progressed.io/bar/92) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Far Cry Primal | 20 GB | 14 GB | 6 GB | ![70](http://progressed.io/bar/70) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Final Fantasy IX | 7.3 GB | 4.4 GB | 2.9 GB | ![60](http://progressed.io/bar/60) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Firewatch | 3.5 GB | 1.9 GB | 1.6 GB | ![54](http://progressed.io/bar/54) |
+| ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg) | Fortnite: Battle Royale | 15.3 GB | 4.6 GB | 10.7 GB | ![30](http://progressed.io/bar/30) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Fortnite: Battle Royale | 16 GB | 930 MB | 15.1 GB | ![6](http://progressed.io/bar/6) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Gang Beasts | 990 MB | 600 MB | 390 MB | ![61](http://progressed.io/bar/61) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Garry's Mod | 3.7 GB | 2.3 GB | 1.3 GB | ![64](http://progressed.io/bar/64) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | GearUp | 1.2 GB | 800 MB | 380 MB | ![68](http://progressed.io/bar/68) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Golf It! | 4.4 GB | 1.6 GB | 2.8 GB | ![36](http://progressed.io/bar/36) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Gothic | 1.1 GB | 900 MB | 200 MB | ![82](http://progressed.io/bar/82) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Grim Dawn: Ashes of Malmouth | 6.5 GB | 5.9 GB | 670 MB | ![90](http://progressed.io/bar/90) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Grow Up | 940 MB | 550 MB | 390 MB | ![59](http://progressed.io/bar/59) |
+| ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg) | GTA V | 72 GB | 69 GB | 3 GB | ![96](http://progressed.io/bar/96) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Guild Wars 2 | 36.2 GB | 4.1 GB | 32.1 GB | ![11](http://progressed.io/bar/11) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Gwent | 2.6 GB | 2.1 GB | 460 MB | ![82](http://progressed.io/bar/82) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Heat Signature | 170 MB | 140 MB | 30 MB | ![82](http://progressed.io/bar/82) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Heavy Metal Machines | 4.5 GB | 2.8 GB | 1.8 GB | ![61](http://progressed.io/bar/61) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Hellblade: Senua's Sacrifice | 38 GB | 11 GB | 27 GB | ![29](http://progressed.io/bar/29) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Hob | 3.4 GB | 3.1 GB | 330 MB | ![90](http://progressed.io/bar/90) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Hollow Knight | 8.9 GB | 2.1 GB | 6.8 GB | ![23](http://progressed.io/bar/23) |
+
+---
+
+# I-L
+
+| Algorithm | Game | Before | After | Savings | %Compression| 
+|------------------------------------------------------------:|-------------------------------------|--------:|--------:|--------:|:------------------------------------:|
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | I Am Setsuna | 1.4 GB | 1.4 GB | 70 MB | ![95](http://progressed.io/bar/95) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Just Cause 3 | 60.3 GB | 50.2 GB | 10.1 GB | ![83](http://progressed.io/bar/83) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Kerbal Space Program | 3.1 GB | 1.9 GB | 1.2 GB | ![60](http://progressed.io/bar/60) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Last Day of June | 3 GB | 1.8 GB | 1.2 GB | ![59](http://progressed.io/bar/59) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | League of Legends | 9.2 GB | 8.7 GB | 500 MB | ![95](http://progressed.io/bar/95) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Lego Harry Potter Years 5-7 | 7.4 GB | 7.3 GB | 63 MB | ![99](http://progressed.io/bar/99) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Life is Strange: Season 1 | 11 GB | 10 GB | 1 GB | ![91](http://progressed.io/bar/91) |
+
+---
+
+# M-P
+
+| Algorithm | Game | Before | After | Savings | %Compression| 
+|------------------------------------------------------------:|-------------------------------------|--------:|--------:|--------:|:------------------------------------:|
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Magicka | 1.2 GB | 1.1 GB | 130 MB | ![89](http://progressed.io/bar/89) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Mass Effect: Andromeda | 51 GB | 50 GB | 1 GB | ![98](http://progressed.io/bar/98) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Microsoft FSX | 13 GB | 9 GB | 4 GB | ![69](http://progressed.io/bar/69) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Middle-earth: Shadow of War | 100 GB | 100 GB | 0 MB | ![100](http://progressed.io/bar/100) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Need for Speed (2015) | 13.6 GB | 12.1 GB | 1.5 GB | ![89](http://progressed.io/bar/89) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | NieR:Automata | 27 GB | 14 GB | 13 GB | ![52](http://progressed.io/bar/52) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | No Man's Sky (Atlas Rises Update) | 6.1 GB | 6 GB | 90 MB | ![99](http://progressed.io/bar/99) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | NWN Diamond | 6.2 GB | 3.4 GB | 2.8 GB | ![55](http://progressed.io/bar/55) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Orcs Must Die! | 4.8 GB | 2.3 GB | 2.5 GB | ![48](http://progressed.io/bar/48) |
+| ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg) | Ori and the Blind Forest | 10.2 GB | 5.1 GB | 5.1 GB | ![50](http://progressed.io/bar/50) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Overwatch | 13.4 GB | 13.2 GB | 200 MB | ![99](http://progressed.io/bar/99) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Paragon | 37 GB | 21 GB | 16 GB | ![57](http://progressed.io/bar/57) |
+| ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg) | Payday 2 | 40.9 GB | 27.4 GB | 13.5 GB | ![67](http://progressed.io/bar/67) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Payday 2 | 41 GB | 27 GB | 14 GB | ![66](http://progressed.io/bar/66) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Planetside 2 | 17.3 GB | 12.3 GB | 5 GB | ![71](http://progressed.io/bar/71) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Player Unknown's: Battlegrounds | 7.2 GB | 7 GB | 200 MB | ![97](http://progressed.io/bar/97) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Portal 2 | 12 GB | 8 GB | 4 GB | ![67](http://progressed.io/bar/67) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Portal Stories: Mel | 8.5 GB | 5.7 GB | 2.9 GB | ![66](http://progressed.io/bar/66) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Prey | 18 GB | 18 GB | 0 MB | ![100](http://progressed.io/bar/100) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Project Cars | 21.6 GB | 21.1 GB | 500 MB | ![98](http://progressed.io/bar/98) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Pyre | 6.2 GB | 5.7 GB | 450 MB | ![93](http://progressed.io/bar/93) |
+
+---
+
+# Q-T
+
+| Algorithm | Game | Before | After | Savings | %Compression| 
+|------------------------------------------------------------:|-------------------------------------|--------:|--------:|--------:|:------------------------------------:|
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Rainbow Six: Seige | 36 GB | 26 GB | 10 GB | ![72](http://progressed.io/bar/72) |
+| ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg) | Road Redemption | 5.6 GB | 3.3 GB | 2.3 GB | ![59](http://progressed.io/bar/59) |
+| ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg) | Rocket League | 7.6 GB | 7.3 GB | 269 MB | ![96](http://progressed.io/bar/96) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | RUINER | 10 GB | 5.5 GB | 4.5 GB | ![55](http://progressed.io/bar/55) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | SHENZHEN.IO | 370 MB | 340 MB | 30 MB | ![92](http://progressed.io/bar/92) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Sniper: Ghost Warrior 2 | 7.9 GB | 7.6 GB | 316 MB | ![96](http://progressed.io/bar/96) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Soma | 20 GB | 12 GB | 8 GB | ![60](http://progressed.io/bar/60) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Sonic & All Stars Racing TF | 7 GB | 4.6 GB | 2.4 GB | ![65](http://progressed.io/bar/65) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | South Park - The Stick of Truth | 5.4 GB | 4.4 GB | 1.1 GB | ![80](http://progressed.io/bar/80) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | SpaceChem | 280 MB | 110 MB | 170 MB | ![39](http://progressed.io/bar/39) |
+| ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg) | Star Citizen | 30.5 GB | 30.1 GB | 400 MB | ![99](http://progressed.io/bar/99) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Starcraft I | 7 GB | 6.9 GB | 100 MB | ![99](http://progressed.io/bar/99) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Subnautica | 16 GB | 8 GB | 8 GB | ![50](http://progressed.io/bar/50) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Tabletop Simulator | 5.8 GB | 4.8 GB | 970 MB | ![83](http://progressed.io/bar/83) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Team Fortress 2 | 19.4 GB | 11 GB | 8.4 GB | ![57](http://progressed.io/bar/57) |
+| ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg) | The Binding of Isaac: Rebirth | 300 MB | 300 MB | 0 MB | ![100](http://progressed.io/bar/100) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | The Division | 46 GB | 45 GB | 1 GB | ![98](http://progressed.io/bar/98) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | The Forest | 3.3 GB | 2.5 GB | 800 MB | ![76](http://progressed.io/bar/76) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | The Long Dark | 6 GB | 4.1 GB | 1.9 GB | ![68](http://progressed.io/bar/68) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | The Walking Dead: Season 2 | 8.2 GB | 4.3 GB | 3.9 GB | ![52](http://progressed.io/bar/52) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | The Witcher 3 | 50 GB | 43 GB | 7 GB | ![86](http://progressed.io/bar/86) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | The Witcher Enhanced Edition | 15.6 GB | 11.6 GB | 4 GB | ![74](http://progressed.io/bar/74) |
+| ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg) | theBlu | 3.8 GB | 2.1 GB | 1.7 GB | ![55](http://progressed.io/bar/55) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Titanfall 2 | 63.3 GB | 40.1 GB | 23.2 GB | ![63](http://progressed.io/bar/63) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Tom Clancy's Rainbow Six Siege | 37 GB | 25 GB | 12 GB | ![68](http://progressed.io/bar/68) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Tomb Raider | 10.3 GB | 9.5 GB | 800 MB | ![92](http://progressed.io/bar/92) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Torchlight 2 | 1.7 GB | 1.7 GB | 0 MB | ![100](http://progressed.io/bar/100) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Total War: Warhammer | 35 GB | 22 GB | 13 GB | ![63](http://progressed.io/bar/63) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Total War: Warhammer II | 38 GB | 29 GB | 9 GB | ![76](http://progressed.io/bar/76) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Transistor | 3.4 GB | 2.7 GB | 700 MB | ![79](http://progressed.io/bar/79) |
+
+---
+
+# U-Z
+
+| Algorithm | Game | Before | After | Savings | %Compression| 
+|------------------------------------------------------------:|-------------------------------------|--------:|--------:|--------:|:------------------------------------:|
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Uno | 2.3 GB | 800 MB | 1.5 GB | ![35](http://progressed.io/bar/35) |
+| ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg) | Uno | 2.3 GB | 800 MB | 1.5 GB | ![35](http://progressed.io/bar/35) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Unreal Tournament 4 Alpha | 19.3 GB | 2.8 GB | 16.5 GB | ![15](http://progressed.io/bar/15) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | War Thunder | 19.3 GB | 18.3 GB | 1 GB | ![95](http://progressed.io/bar/95) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | War Thunder | 30 GB | 26 GB | 4 GB | ![87](http://progressed.io/bar/87) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Warframe | 23 GB | 9 GB | 14 GB | ![39](http://progressed.io/bar/39) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | World of Tanks | 30 GB | 20 GB | 10 GB | ![67](http://progressed.io/bar/67) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | World of Warcraft | 46.3 GB | 44.8 GB | 1.5 GB | ![97](http://progressed.io/bar/97) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | XCOM 2 War of the Chosen | 127 GB | 109 GB | 18 GB | ![86](http://progressed.io/bar/86) |
+
+
+---
+
+# Contributing
+If you want to add a game to the Wiki, please fill out the form here: [Add Game Compression Result](https://goo.gl/forms/m59nBhLnEthSeqrC3)
+
+
+
+
+Or, open a new issue and Title it *"Wiki Result: Game Name"*. 
+Then post your results in the following format to create a table: 
+```
+Game Name | Algorithm Used | Before size in GB | After size in GB | %compressed|
+---|---|---|---|---
+```
