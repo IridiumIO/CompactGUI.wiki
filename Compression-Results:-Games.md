@@ -167,6 +167,7 @@ If you want to add a game to the Wiki, please fill out the form here: [Add Game 
 | ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | The Elder Scrolls Online | 52 GB | 48 GB | 4 GB | ![92](http://progressed.io/bar/92) |
 | ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | The Forest | 3.3 GB | 2.5 GB | 800 MB | ![76](http://progressed.io/bar/76) |
 | ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | The Long Dark | 6 GB | 4.1 GB | 1.9 GB | ![68](http://progressed.io/bar/68) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | The Sims 4 | 20 GB | 19.6 GB | 400 MB | ![98](http://progressed.io/bar/98) |
 | ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | The Walking Dead: Season 2 | 8.2 GB | 4.3 GB | 3.9 GB | ![52](http://progressed.io/bar/52) |
 | ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | The Witcher 3 | 50 GB | 43 GB | 7 GB | ![86](http://progressed.io/bar/86) |
 | ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | The Witcher Enhanced Edition | 15.6 GB | 11.6 GB | 4 GB | ![74](http://progressed.io/bar/74) |
