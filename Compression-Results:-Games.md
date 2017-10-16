@@ -69,6 +69,7 @@ If you want to add a game to the Wiki, please fill out the form here: [Add Game 
 | ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Elite Dangerous | 26 GB | 26 GB | 0 MB | ![100](http://progressed.io/bar/100) |
 | ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Enter the Gungeon | 1 GB | 200 MB | 800 MB | ![20](http://progressed.io/bar/20) |
 | ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg) | Escape from Tarkov | 9.5 GB | 4.8 GB | 4.7 GB | ![51](http://progressed.io/bar/51) |
+| ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg) | Eve Online | 3.3 GB | 3.1 GB | 200 MB | ![94](http://progressed.io/bar/94) |
 | ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Everquest | 25 GB | 21 GB | 4 GB | ![84](http://progressed.io/bar/84) |
 | ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Fallout 4 | 26 GB | 25 GB | 1 GB | ![96](http://progressed.io/bar/96) |
 | ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Far Cry 2 | 3.3 GB | 2.8 GB | 468 MB | ![86](http://progressed.io/bar/86) |
@@ -159,6 +160,7 @@ If you want to add a game to the Wiki, please fill out the form here: [Add Game 
 | ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Team Fortress 2 | 19.4 GB | 11 GB | 8.4 GB | ![57](http://progressed.io/bar/57) |
 | ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg) | The Binding of Isaac: Rebirth | 300 MB | 300 MB | 0 MB | ![100](http://progressed.io/bar/100) |
 | ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | The Division | 46 GB | 45 GB | 1 GB | ![98](http://progressed.io/bar/98) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | The Elder Scrolls Online | 52 GB | 48 GB | 4 GB | ![92](http://progressed.io/bar/92) |
 | ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | The Forest | 3.3 GB | 2.5 GB | 800 MB | ![76](http://progressed.io/bar/76) |
 | ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | The Long Dark | 6 GB | 4.1 GB | 1.9 GB | ![68](http://progressed.io/bar/68) |
 | ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | The Walking Dead: Season 2 | 8.2 GB | 4.3 GB | 3.9 GB | ![52](http://progressed.io/bar/52) |
