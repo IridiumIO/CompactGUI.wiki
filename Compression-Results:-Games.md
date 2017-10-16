@@ -202,6 +202,7 @@ If you want to add a game to the Wiki, please fill out the form here: [Add Game 
 | ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | World of Tanks | 30 GB | 20 GB | 10 GB | ![67](http://progressed.io/bar/67) |
 | ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | World of Warcraft | 46.3 GB | 44.8 GB | 1.5 GB | ![97](http://progressed.io/bar/97) |
 | ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | XCOM 2 War of the Chosen | 127 GB | 109 GB | 18 GB | ![86](http://progressed.io/bar/86) |
+| ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg) | Yooka-Layle | 9.2 GB | 5.9 GB | 3.3 GB | ![64](http://progressed.io/bar/64) |
 
 
 ---
