@@ -114,6 +114,7 @@ If you want to add a game to the Wiki, please fill out the form here: [Add Game 
 | ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | I Am Setsuna | 1.4 GB | 1.4 GB | 70 MB | ![95](http://progressed.io/bar/95) |
 | ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Just Cause 3 | 60.3 GB | 50.2 GB | 10.1 GB | ![83](http://progressed.io/bar/83) |
 | ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Kerbal Space Program | 3.1 GB | 1.9 GB | 1.2 GB | ![60](http://progressed.io/bar/60) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Kreedz Climbing | 7.3 GB | 4.3 GB | 3 GB | ![59](http://progressed.io/bar/59) |
 | ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Last Day of June | 3 GB | 1.8 GB | 1.2 GB | ![59](http://progressed.io/bar/59) |
 | ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | League of Legends | 9.2 GB | 8.7 GB | 500 MB | ![95](http://progressed.io/bar/95) |
 | ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Lego Harry Potter Years 5-7 | 7.4 GB | 7.3 GB | 63 MB | ![99](http://progressed.io/bar/99) |
