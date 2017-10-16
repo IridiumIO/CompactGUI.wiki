@@ -5,9 +5,15 @@ The following tables show games that have been compressed.
 If you want to add a game to the Wiki, please fill out the form here: [Add Game Compression Result](https://goo.gl/forms/m59nBhLnEthSeqrC3)
 
 
+## Contents
+>[A-D](https://github.com/ImminentFate/CompactGUI/wiki/Compression-Results:-Games#a-d)  
+[E-H](https://github.com/ImminentFate/CompactGUI/wiki/Compression-Results:-Games#e-h)  
+[I-L](https://github.com/ImminentFate/CompactGUI/wiki/Compression-Results:-Games#i-l)  
+[M-P](https://github.com/ImminentFate/CompactGUI/wiki/Compression-Results:-Games#m-p)  
+[Q-T](https://github.com/ImminentFate/CompactGUI/wiki/Compression-Results:-Games#q-t)  
+[U-Z](https://github.com/ImminentFate/CompactGUI/wiki/Compression-Results:-Games#u-z)
 
-
----
+----
 
 # A-D
 
@@ -59,6 +65,7 @@ If you want to add a game to the Wiki, please fill out the form here: [Add Game 
 | ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Divinity Original Sin 2 | 27 GB | 23 GB | 4 GB | ![85](http://progressed.io/bar/85) |
 | ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | DOOM 2013 | 62 GB | 38 GB | 24 GB | ![61](http://progressed.io/bar/61) |
 | ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg) | DOOM 2013 | 67 GB | 59 GB | 8 GB | ![88](http://progressed.io/bar/88) |
+| ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Dragon Age: Inquisition | 27 GB | 26 GB | 1 GB | ![96](http://progressed.io/bar/96) |
 | ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Dragon Age Origins Ultimate Edition | 24 GB | 14 GB | 10 GB | ![58](http://progressed.io/bar/58) |
 | ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg) | Dungeon Defenders 2 | 11.4 GB | 6.7 GB | 4.7 GB | ![59](http://progressed.io/bar/59) |
 | ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg) | Dying Light | 16 GB | 12 GB | 4 GB | ![75](http://progressed.io/bar/75) |
