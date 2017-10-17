@@ -9,3 +9,7 @@ This has gained a lot more traction than I thought it would, so there are a few 
 
 * **This is not for use on programs or games that change frequently** - If you have an online game that receives dozens of updates a month, it's probably not best to use the Xpress functions, for the reason mentioned in the first point. For these games use the `compact.exe /c /s` function instead, without any extra `/exe:` flags
 
+* **Copying files to other systems or syncing to online services will not be compressed** - According to two users' test results, this means that you can safely use this on OneDrive and Google Drive folders, as only the local variant will be compressed. If you copy the files to another drive or computer, they will be decompressed. **However** If your computer fails, you will only be able to recover the compressed files by placing the drive in a Windows 10 PC as other OSes cannot read the compression algorithms. 
+
+* **Works on Windows 10 Only** - The features used in this program were only introduced in Windows 10. Earlier OSes will not be able to run this program. 
+
