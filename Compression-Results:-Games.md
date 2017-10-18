@@ -17,8 +17,8 @@ If you want to add a game to the Wiki, please fill out the form here: [Add Game 
 
 # A-D
 
-| Algorithm | Game | Before | After | Savings | %Compression| 
-:-----:|:-----|-----:|-----:|-----:|:-----:
+| Alg. | Game | Before | After | Savings | %Compression| 
+-----:|:-----|-----:|-----:|-----:|:-----:
 ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg)|007 Legends|9.2 GB|8.9 GB|300 MB|![97](http://progressed.io/bar/97)
 ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg)|7 Days to Die|3.7 GB|2 GB|1.7 GB|![54](http://progressed.io/bar/54)
 ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg)|A Hat in Time|4.5 GB|4 GB|510 MB|![89](http://progressed.io/bar/89)
@@ -185,8 +185,8 @@ If you want to add a game to the Wiki, please fill out the form here: [Add Game 
 
 # E-H
 
-| Algorithm | Game | Before | After | Savings | %Compression| 
-:-----:|:-----|-----:|-----:|-----:|:-----:
+| Alg. | Game | Before | After | Savings | %Compression| 
+-----:|:-----|-----:|-----:|-----:|:-----:
 ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg)|Elder Scrolls Online|57 GB|52 GB|5 GB|![91](http://progressed.io/bar/91)
 ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg)|Elite Dangerous |26 GB|26 GB|0 MB|![100](http://progressed.io/bar/100)
 ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg)|Enter the Gungeon|1 GB|200 MB|800 MB|![20](http://progressed.io/bar/20)
@@ -270,8 +270,8 @@ If you want to add a game to the Wiki, please fill out the form here: [Add Game 
 
 # I-L
 
-| Algorithm | Game | Before | After | Savings | %Compression| 
-:-----:|:-----|-----:|-----:|-----:|:-----:
+| Alg. | Game | Before | After | Savings | %Compression| 
+-----:|:-----|-----:|-----:|-----:|:-----:
 ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg)|I Am Setsuna|1.4 GB|1.4 GB|70 MB|![95](http://progressed.io/bar/95)
 ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg)|Immortal Redneck|3.8 GB|2.1 GB|1.7 GB|![55](http://progressed.io/bar/55)
 ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg)|Infested Planet|330 MB|101 MB|229 MB|![30](http://progressed.io/bar/30)
@@ -308,8 +308,8 @@ If you want to add a game to the Wiki, please fill out the form here: [Add Game 
 
 
 # M-P
-| Algorithm | Game | Before | After | Savings | %Compression| 
-:-----:|:-----|-----:|-----:|-----:|:-----:
+| Alg. | Game | Before | After | Savings | %Compression| 
+-----:|:-----|-----:|-----:|-----:|:-----:
 ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg)|Mad Max|32 GB|32 GB|0 MB|![100](http://progressed.io/bar/100)
 ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg)|Magicka|1.2 GB|1.1 GB|130 MB|![89](http://progressed.io/bar/89)
 ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg)|Mark of the Ninja|2.6 GB|2.4 GB|200 MB|![92](http://progressed.io/bar/92)
@@ -377,8 +377,8 @@ If you want to add a game to the Wiki, please fill out the form here: [Add Game 
 
 # Q-T
 
-| Algorithm | Game | Before | After | Savings | %Compression| 
-:-----:|:-----|-----:|-----:|-----:|:-----:
+| Alg. | Game | Before | After | Savings | %Compression| 
+-----:|:-----|-----:|-----:|-----:|:-----:
 ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg)|Quake 2|541 MB|421 MB|120 MB|![78](http://progressed.io/bar/78)
 ![XPress8K](https://img.shields.io/badge/-XP8K-yellow.svg)|Quake 4|2.5 GB|2.4 GB|100 MB|![96](http://progressed.io/bar/96)
 ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg)|Quake Champions|14 GB|4.4 GB|9.6 GB|![31](http://progressed.io/bar/31)
@@ -527,8 +527,8 @@ If you want to add a game to the Wiki, please fill out the form here: [Add Game 
 
 
 # U-Z
-| Algorithm | Game | Before | After | Savings | %Compression| 
-:-----:|:-----|-----:|-----:|-----:|:-----:
+| Alg. | Game | Before | After | Savings | %Compression| 
+-----:|:-----|-----:|-----:|-----:|:-----:
 ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg)|Ultra Street Fighter IV|15 GB|11 GB|4 GB|![73](http://progressed.io/bar/73)
 ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg)|Undertale|152 MB|128 MB|24 MB|![84](http://progressed.io/bar/84)
 ![XPress16K](https://img.shields.io/badge/-XP16K-green.svg)|Universe Sandbox²|2.2 GB|1.3 GB|900 MB|![59](http://progressed.io/bar/59)
