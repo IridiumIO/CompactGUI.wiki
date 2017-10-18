@@ -2,7 +2,7 @@ The following tables show programs that have been compressed.
 
 **Note the progress bar colours are reversed. (Red = more compressed, Green = less compressed)**
 
-If you want to add a game to the Wiki, please fill out the form here: [Add Program Compression Result](https://goo.gl/forms/m59nBhLnEthSeqrC3)
+If you want to add a game to the Wiki, please fill out the form here: [Add Program Compression Result](https://docs.google.com/forms/d/e/1FAIpQLSd7-2fvu4dBerOFvp14kpl0MAqcbKVo95SXynSxN0gnRoQHvQ/viewform?usp=sf_link)
 
 ---
 | Algorithm | Program | Before | After | Savings | %Compression |
