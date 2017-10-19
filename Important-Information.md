@@ -15,7 +15,11 @@ This has gained a lot more traction than I thought it would, so there are a few 
 
 ### Localization Issues [#40](https://github.com/ImminentFate/CompactGUI/issues/40)
 The program was designed in English and parses Windows for strings it expects to find in English. If you use another language on your system you will likely have bugs. Note that most of these bugs are purely visual, however some are functional. 
+
  * **Stuck at `Compressing, please wait...`** - This is a purely visual glitch, and the actual compression will complete just fine, you just won't be able to see the results bars. Click on "Show Detailed Progress" instead. This is the most common language-related issue. 
+
+   * Most people get stuck when the text is at 100%, some people will get stuck at 0%, but the compression will still finish. You may get a warning when you try to close the program, but check the detailed progress to see if it's actually finished, and then you can safely close it. 
+
  * **The program compresses its own folder instead of the selected one** - This occurs when the selected folder contains characters that make the windows `cd` function fail, which means the target folder never gets set. This will result in the program trying to compress the folder that it is in instead. Confirmed to happen with folders in Polish. 
  * **
 
