@@ -13,3 +13,5 @@ This has gained a lot more traction than I thought it would, so there are a few 
 
 * **Works on Windows 10 Only** - The features used in this program were only introduced in Windows 10. Earlier OSes will not be able to run this program. 
 
+* **Possible Issues if your system is not in English** - The program was designed in English and parses Windows for strings it expects to find in English. If you use another language on your system you will almost certainly have bugs. Note that most of these bugs are purely visual, however some are functional. 
+
