@@ -9,7 +9,7 @@ This has gained a lot more traction than I thought it would, so there are a few 
 ### Limitations
 
 * **This compression may not be permanent** - it's a limitation of Windows itself, that the Xpress and LZX functions cannot be run live on new files that are added to the compressed folders. What this means is that over time, with updates to your games, you will experience compression decay; the folder will slowly but surely grow in size until it is back to its original size. You can somewhat get around this by first running Compact on any folder you choose, then run `compact.exe /c /s` on the folder *afterwards* which will mark it so that future files will get compressed 
-  * Note however that this will *not* use the Xpress algorithm, so the compression of new files won't quite be as significant, but it will avoid the folder decompressing entirely over time. This is still better than using the default NTFS compression in Windows ("compress this folder to save space") 
+  * Note however that this will *not* use the Xpress algorithm, so the compression of new files won't quite be as significant. This is still better than using the default NTFS compression in Windows ("compress this folder to save space"). HOWEVER, THIS WILL **NOT** COMPRESS FILES THAT ARE *UPDATED* IN THE FOLDER. ONLY *NEW* FILES ADDED WILL BE COMPRESSED. 
 
 * **Some games don't like this compression** - Guild Wars 2 is an example, it compresses down massively, but as soon as you run the game it will hang as it uncompresses the entire game again before it lets you play it. 
 
