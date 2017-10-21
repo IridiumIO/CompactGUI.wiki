@@ -2,6 +2,9 @@ Important Information
 ---
 This has gained a lot more traction than I thought it would, so there are a few things that need to be cleared up: 
 
+* **I compressed the folder but TreeSize/Spacesniffer still show it as taking up the full space? Why?** - Those programs can only read the Folder's size, *not* the size taken on disk, because that is much harder to read. To see this information right click the folder and go to properties. 
+
+
 ### Limitations
 
 * **This compression may not be permanent** - it's a limitation of Windows itself, that the Xpress and LZX functions cannot be run live on new files that are added to the compressed folders. What this means is that over time, with updates to your games, you will experience compression decay; the folder will slowly but surely grow in size until it is back to its original size. You can somewhat get around this by first running Compact on any folder you choose, then run `compact.exe /c /s` on the folder *afterwards* which will mark it so that future files will get compressed 
