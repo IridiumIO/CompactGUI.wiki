@@ -1,9 +1,9 @@
 The following tables show games that have been compressed. 
 
 **Note that a red `%Savings` does not necessarily mean it's bad. Colours are allocated by thirds:** 
- - **Red** = 0 to 33% Smaller
- - **Orange** = 34 to 66% Smaller
- - **Green** = 67 to 100% Smaller
+ - **Red** = 0 to 30% Smaller
+ - **Orange** = 30 to 70% Smaller
+ - **Green** = 70 to 100% Smaller
 
 
 If you want to add a game to the Wiki, please fill out the form here: [Add Game Compression Result](https://goo.gl/forms/m59nBhLnEthSeqrC3)
