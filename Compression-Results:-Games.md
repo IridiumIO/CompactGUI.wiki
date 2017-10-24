@@ -10,7 +10,7 @@ If you want to add a game to the Wiki, please fill out the form here: [Add Game 
 
 
 ----
-<a href="https://github.com/ImminentFate/CompactGUI/wiki/Compression-Results:-Games"><img src="https://img.shields.io/badge/Total_Games-1112-blue.svg"></a>
+<a href="https://github.com/ImminentFate/CompactGUI/wiki/Compression-Results:-Games"><img src="https://img.shields.io/badge/Total_Games-1173-blue.svg"></a>
 
 &nbsp;
 
