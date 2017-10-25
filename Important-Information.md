@@ -4,6 +4,8 @@ This has gained a lot more traction than I thought it would, so there are a few 
 
 * **I compressed the folder but TreeSize/Spacesniffer still show it as taking up the full space? Why?** - Those programs can only read the Folder's size, *not* the size taken on disk, because that is much harder to read. To see this information right click the folder and go to properties. 
 
+* **My SSD's free space doesn't seem to increase after compressing** - The folders are still compressed, this seems to be an issue with how the SSD size is being reported in Windows. Open the drive in Explorer, then press `Ctrl + A` to select everything, then `Right Click > Properties` and check the size on Disk there to see if there's a difference. 
+
 * **Does this affect performance?** - Yes and No. It's compression, so extra CPU power is required to decompress the program files as they're needed, however the XPRESS algorithm is highly efficient and designed for minimal CPU overhead. Any reasonable CPU will have minimal to no performance impact, and those using slower HDDs may even see a performance *improvement* as the smaller files can be transferred to the CPU much faster for processing. See the Microsoft doc [here](https://msdn.microsoft.com/en-us/library/windows/desktop/hh920921(v=vs.85).aspx)
 
 ### Limitations
