@@ -2,6 +2,8 @@ Important Information
 ---
 This has gained a lot more traction than I thought it would, so there are a few things that need to be cleared up: 
 
+* **What Operating Systems does this work on?** - CompactGUI uses the new algorithm introduced in Windows 10. Therefore, this program won't work on older OSes. 
+
 * **I compressed the folder but TreeSize/Spacesniffer still show it as taking up the full space? Why?** - Those programs can only read the Folder's size, *not* the size taken on disk, because that is much harder to read. To see this information right click the folder and go to properties. 
 
 * **My SSD's free space doesn't seem to increase after compressing** - The folders are still compressed, this seems to be an issue with how the SSD size is being reported in Windows. Open the drive in Explorer, then press `Ctrl + A` to select everything, then `Right Click > Properties` and check the size on Disk there to see if there's a difference. 
@@ -17,7 +19,7 @@ This has gained a lot more traction than I thought it would, so there are a few 
 
 * **Some games don't like this compression** - Guild Wars 2 is an example, it compresses down massively, but as soon as you run the game it will hang as it uncompresses the entire game again before it lets you play it. 
 
-* **Copying files to other systems or syncing to online services will not be compressed** - According to two users' test results, this means that you can safely use this on OneDrive and Google Drive folders, as only the local variant will be compressed. If you copy the files to another drive or computer, they will be decompressed. **However** If you're compressing files on an external drive, note that those files will only be able to be read on a Windows 10 PC until they're uncompressed again. 
+* **Copying files to other systems or syncing to online services will not be compressed** - This means that you can safely use this on OneDrive and Google Drive folders, as only the local variant will be compressed. If you copy the files to another drive or computer, they will be decompressed. **However** If you're compressing files on an external drive, note that those files will only be able to be read on a Windows 10 PC until they're uncompressed again. 
 
 * **Works on Windows 10 Only** - The features used in this program were only introduced in Windows 10. Earlier OSes will not be able to run this program. 
 
