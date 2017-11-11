@@ -2,7 +2,7 @@ Important Information
 ---
 This has gained a lot more traction than I thought it would, so there are a few things that need to be cleared up: 
 
-* **What Operating Systems does this work on?** - CompactGUI uses the new algorithm introduced in Windows 10. Therefore, this program won't work on older OSes. 
+* **What Operating Systems does this work on?** - CompactGUI uses the new algorithm introduced in Windows 10. Therefore, this program won't work on older OSes. This program will not work on Linux or OSX either. 
 
 * **I compressed the folder but TreeSize/Spacesniffer still show it as taking up the full space? Why?** - Those programs can only read the Folder's size, *not* the size taken on disk, because that is much harder to read. To see this information right click the folder and go to properties. 
 
