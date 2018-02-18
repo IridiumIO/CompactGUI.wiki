@@ -2,17 +2,21 @@ Important Information
 ---
 This has gained a lot more traction than I thought it would, so there are a few things that need to be cleared up: 
 
-* **What Operating Systems does this work on?** - CompactGUI uses the new algorithm introduced in Windows 10. Therefore, this program won't work on older OSes. This program will not work on Linux or OSX either. 
+#### What Operating Systems does this work on?
+CompactGUI uses the new algorithms introduced in Windows 10, and is therefore limited to this OS only. 
 
-* **I compressed the folder but TreeSize/Spacesniffer still show it as taking up the full space? Why?** - Those programs can only read the Folder's size, *not* the size taken on disk, because that is much harder to read. To see this information right click the folder and go to properties. 
+#### I compressed the folder but TreeSize/Spacesniffer still show it as taking up the full space? Why?
+Those programs can only read the Folder's size, *not* the size taken on disk, because that is much harder to read. To see this information right click the folder and go to properties. 
 
-* **My SSD's free space doesn't seem to increase after compressing** - ~~The folders are still compressed, this seems to be an issue with how the SSD size is being reported in Windows. Open the drive in Explorer, then press `Ctrl + A` to select everything, then `Right Click > Properties` and check the size on Disk there to see if there's a difference.~~ 
+#### My SSD's free space doesn't seem to increase after compressing
+This is due to a rather ugly bug in Windows where a file >4GB that gets compressed will be blatantly inaccurate. A workaround for this has been implemented as of [Version 2.5.0](https://github.com/ImminentFate/CompactGUI/releases)
 
-**Edit**: Windows has a rather ugly bug where a file that is >4GB in size that gets compressed will be blatantly inaccurate. For example, compact.exe will compress a 4.5GB file down to 1.2GB. In reality, the actual compressed size is (4.5GB - (4GB + 1.2GB)) = 0.3GB. So for games and programs that contain single massive files over 4GB (virtual disks, etc.) you cannot trust the results from compact.exe (which also makes CompactGUI inaccurate) *nor* can you trust the file's properties window. You can only see the true size by checking the hard drive's size before and after compression. I am working on a stopgap fix for this until Microsoft sorts their bug out, but it requires a complete rewrite of the program's inner workings, so it will take time. 
+#### Does this affect performance?
 
-* **Does this affect performance?** - Yes and No. It's compression, so extra CPU power is required to decompress the program files as they're needed, however the XPRESS algorithm is highly efficient and designed for minimal CPU overhead. Any reasonable CPU will have minimal to no performance impact, and those using slower HDDs may even see a performance *improvement* as the smaller files can be transferred to the CPU much faster for processing. See the Microsoft doc [here](https://msdn.microsoft.com/en-us/library/windows/desktop/hh920921(v=vs.85).aspx)
+Yes and No. It's compression, so extra CPU power is required to decompress the program files as they're needed, however the XPRESS algorithm is highly efficient and designed for minimal CPU overhead. Any reasonable CPU will have minimal to no performance impact, and those using slower HDDs may even see a performance *improvement* as the smaller files can be transferred to the CPU much faster for processing. See the Microsoft doc [here](https://msdn.microsoft.com/en-us/library/windows/desktop/hh920921(v=vs.85).aspx)
 
-* **I copied/moved the compressed folder but it's no longer compressed. Why?** - Compression depends on the files staying exactly where they were. If you move them, they'll get decompressed at the new location. If you copy them, the copies will get decompressed. 
+#### I copied/moved the compressed folder but it's no longer compressed. Why?
+Compression depends on the files staying exactly where they were. If you move them, they'll get decompressed at the new location. If you copy them, the copies will get decompressed. 
 
 ### Limitations
 
