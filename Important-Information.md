@@ -11,6 +11,9 @@ Those programs can only read the Folder's size, *not* the size taken on disk, be
 #### My SSD's free space doesn't seem to increase after compressing
 This is due to a rather ugly bug in Windows where a file >4GB that gets compressed will be blatantly inaccurate. A workaround for this has been implemented as of [Version 2.5.0](https://github.com/ImminentFate/CompactGUI/releases)
 
+#### Won't this affect the lifespan of my SSD by increasing reads/writes?
+Technically yes, but from a realistic standpoint the impact this program has on your drive is going to be neglible. Most consumer SSDs are capable of sustaining at least 20GB of writes *per day for over 10 years* - You will likely upgrade your computer and SSD several times over before it starts to fail because of excessive writes. 
+
 #### Does this affect performance?
 
 Yes and No. It's compression, so extra CPU power is required to decompress the program files as they're needed, however the XPRESS algorithm is highly efficient and designed for minimal CPU overhead. Any reasonable CPU will have minimal to no performance impact, and those using slower HDDs may even see a performance *improvement* as the smaller files can be transferred to the CPU much faster for processing. See the Microsoft doc [here](https://msdn.microsoft.com/en-us/library/windows/desktop/hh920921(v=vs.85).aspx)
