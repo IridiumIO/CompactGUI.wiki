@@ -1,5 +1,5 @@
 - #### [FAQ and Important Information](https://github.com/ImminentFate/CompactGUI/wiki/Important-Information)
-- #### [New Community Compression Results](https://github.com/ImminentFate/CompactGUI/wiki/Community-Compression-Results)
+- #### [Compression Results for Games and Programs](https://github.com/ImminentFate/CompactGUI/wiki/Community-Compression-Results)
 - #### [Archived Compression Results](https://github.com/ImminentFate/CompactGUI/wiki/Community-Compression-Results)
   - [Games A-H](https://github.com/ImminentFate/CompactGUI/wiki/Archived-Compression-Results:-Games)
   - [Games I-Q](https://github.com/ImminentFate/CompactGUI/wiki/Compression-Results:-Games-p2)
