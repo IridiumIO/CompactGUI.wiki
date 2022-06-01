@@ -3,13 +3,10 @@ Important Information
 This has gained a lot more traction than I thought it would, so there are a few things that need to be cleared up: 
 
 #### What Operating Systems does this work on?
-CompactGUI uses the new algorithms introduced in Windows 10, and is therefore limited to this OS only. 
+CompactGUI uses the new algorithms introduced in Windows 10, and is therefore limited to this Windows 10 and 11. 
 
 #### I compressed the folder but TreeSize/Spacesniffer still show it as taking up the full space? Why?
 Those programs can only read the Folder's size, *not* the size taken on disk, because that is much harder to read. To see this information right click the folder and go to properties. 
-
-#### My SSD's free space doesn't seem to increase after compressing
-This is due to a rather ugly bug in Windows where a file >4GB that gets compressed will be blatantly inaccurate. A workaround for this has been implemented as of [Version 2.5.0](https://github.com/ImminentFate/CompactGUI/releases)
 
 #### Won't this affect the lifespan of my SSD by increasing reads/writes?
 Technically yes, but from a realistic standpoint the impact this program has on your drive is going to be neglible. Most consumer SSDs are capable of sustaining at least 20GB of writes *per day for over 10 years* - You will likely upgrade your computer and SSD several times over before it starts to fail because of excessive writes. 
@@ -30,6 +27,6 @@ Compression depends on the files staying exactly where they were. If you move th
 
 * **Copying files to other systems or syncing to online services will not be compressed** - This means that you can safely use this on OneDrive and Google Drive folders, as only the local variant will be compressed. If you copy the files to another drive or computer, they will be decompressed. **However** If you're compressing files on an external drive, note that those files will only be able to be read on a Windows 10 PC until they're uncompressed again. 
 
-* **Works on Windows 10 Only** - The features used in this program were only introduced in Windows 10. Earlier OSes will not be able to run this program. 
+* **Works on Windows 10 and 11 Only** - The features used in this program were only introduced in Windows 10. Earlier OSes will not be able to run this program. 
 
 
